@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <meta name="color-scheme" content="dark">
+  <title>Comparer — Prysm</title>
+  <meta name="description" content="Compare les approches de Prysm, Plex, Jellyfin et des services de streaming.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Prysm">
+  <meta property="og:title" content="Comparer — Prysm">
+  <meta property="og:description" content="Compare les approches de Prysm, Plex, Jellyfin et des services de streaming.">
+  <meta property="og:image" content="/assets/social-card.svg">
+  <link rel="icon" href="/assets/showcase/prysm-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/showcase/fonts.css">
+  <link rel="stylesheet" href="/showcase/design-system.css">
+  <link rel="stylesheet" href="/showcase/reference.css">
+  <link rel="stylesheet" href="/showcase/site.css">
+  <link rel="stylesheet" href="/showcase/media.css">
+  <link rel="stylesheet" href="/showcase/panels.css">
+  
+  <noscript><link rel="stylesheet" href="/showcase/no-script.css"></noscript>
+  <script type="module" src="/showcase.js"></script>
+  
+</head>
+<body>
+  <div class="ps-app prysm-showcase">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div aria-hidden="true" id="haut-page"></div>
+<header class="site-header" data-open="false" data-scrolled="false" tabindex="-1">
+<nav class="showcase-container nav-bar" aria-label="Navigation principale">
+<a aria-label="Prysm, accueil" class="nav-logo" href="/"><img alt="Prysm" decoding="async" src="/assets/showcase/prysm-wordmark.svg" height="26"/></a>
+<div class="nav-links">
+  <a class="nav-link" data-nav-link="" href="/applications/">Apps</a>
+  <a class="nav-link" data-nav-link="" href="/serveur/">Serveur</a>
+  <a class="nav-link" data-nav-link="" href="/plus/">Prysm Plus</a>
+  <a class="nav-link" data-nav-link="" href="/tarifs/">Tarifs</a>
+  <a class="nav-link" data-nav-link="" href="/nouveautes/">Nouveautés</a>
+  <a class="nav-link" data-nav-link="" href="/aide/">Aide</a>
+  <a class="nav-link" data-nav-link="" href="/telechargements/">Télécharger</a>
+</div>
+<div class="nav-actions">
+<a aria-label="Architecture de Prysm" class="ps-btn ps-btn--sm ps-btn--icon nav-architecture" href="/code-source/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+</a>
+<a aria-label="Mon compte" class="ps-btn ps-btn--sm ps-btn--icon" href="/mon-compte/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><circle cx="12" cy="8" r="4"></circle><path d="M4 20.5c.9-3.9 4-6 8-6s7.1 2.1 8 6"></path></svg>
+</a>
+<a class="ps-btn ps-btn--sm ps-btn--primary nav-cta" href="/commencer/">Voir la démo</a>
+<button aria-controls="menu-mobile" aria-expanded="false" aria-label="Ouvrir le menu" class="ps-btn ps-btn--sm ps-btn--icon nav-menu" data-showcase-menu="" disabled type="button">
+<span class="icon-swap" data-showcase-sheet="" hidden="" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</span>
+<span class="icon-swap" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+
+<nav aria-label="Navigation mobile" class="nav-sheet" id="menu-mobile" hidden="">
+  <div class="nav-sheet-links">
+    <a data-nav-link="" href="/applications/">Apps</a>
+    <a data-nav-link="" href="/serveur/">Serveur</a>
+    <a data-nav-link="" href="/plus/">Prysm Plus</a>
+    <a data-nav-link="" href="/tarifs/">Tarifs</a>
+    <a data-nav-link="" href="/nouveautes/">Nouveautés</a>
+    <a data-nav-link="" href="/aide/">Aide</a>
+    <a data-nav-link="" href="/telechargements/">Télécharger</a>
+  </div>
+  <div class="nav-sheet-actions">
+    <a class="ps-btn" data-nav-link="" href="/code-source/">Architecture</a>
+    <a class="ps-btn ps-btn--primary" data-nav-link="" href="/commencer/">Voir la démo</a>
+  </div>
+</nav>
+</header>
+
+    <main class="showcase-main showcase-comparer" data-showcase-interactive="" id="contenu" tabindex="-1">
+<section class="showcase-container" style="padding-top: var(--showcase-hero-space); padding-bottom: var(--showcase-section-space); display: flex; flex-direction: column; gap: 24px">
+<p class="fade-up" style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Comparer</p>
+<h1 class="fade-up showcase-display" style="max-width: 18ch">Prysm, comparé honnêtement.</h1><p class="showcase-note">Compare où sont hébergés tes médias et comment tu y accèdes.</p>
+<div aria-label="Comparer avec" class="ps-seg compare-selector" role="group">
+<span aria-hidden="true" class="ps-seg-thumb"></span>
+<button aria-pressed="true" aria-controls="comparer-comparison-plex" data-showcase-select="comparison:plex" type="button">Plex</button>
+<button aria-pressed="false" aria-controls="comparer-comparison-jellyfin" data-showcase-select="comparison:jellyfin" type="button">Jellyfin</button>
+<button aria-pressed="false" aria-controls="comparer-comparison-streaming" data-showcase-select="comparison:streaming" type="button">Streaming</button>
+</div>
+<div class="swap" id="comparer-comparison-plex" data-showcase-panel="comparison:plex" style="--ps-dir: 1; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary); max-width: 720px">Ces deux approches s’appuient sur une médiathèque personnelle. Prysm organise ses fichiers, photos et médias autour du serveur de la maison.</p>
+<div style="overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--border-subtle); background: var(--surface-raised)"><table class="showcase-comparison" role="table" aria-label="Comparaison de Prysm avec Plex" style="width: 100%; border-collapse: collapse"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; width: 30%"><span style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">CRITÈRE</span></th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-headline)">Prysm</th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)">Plex</th>
+</tr>
+</thead><tbody role="rowgroup"><tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Tarifs</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Versions de test gratuites</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Plex</span>Voir plex.tv</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Accès à distance</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Pas dans la V1 · réseau de la maison</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Plex</span>Voir les options Plex</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Hébergement</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Sur ton propre serveur</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Plex</span>Médiathèque personnelle</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Bibliothèque</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Tu choisis les fichiers importés</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Plex</span>Selon tes fichiers et ta configuration</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Projet</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Dépôt privé</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Plex</span>Site de Plex</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="swap" id="comparer-comparison-jellyfin" data-showcase-panel="comparison:jellyfin" hidden="" style="--ps-dir: 1; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary); max-width: 720px">Jellyfin et Prysm s’installent sur une machine que tu choisis. Le guide Prysm détaille les étapes et les plateformes que tu peux tester.</p>
+<div style="overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--border-subtle); background: var(--surface-raised)"><table class="showcase-comparison" role="table" aria-label="Comparaison de Prysm avec Jellyfin" style="width: 100%; border-collapse: collapse"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; width: 30%"><span style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">CRITÈRE</span></th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-headline)">Prysm</th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)">Jellyfin</th>
+</tr>
+</thead><tbody role="rowgroup"><tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Tarifs</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Versions de test gratuites</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Jellyfin</span>Voir jellyfin.org</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Accès à distance</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Pas dans la V1 · réseau de la maison</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Jellyfin</span>Voir la documentation Jellyfin</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Hébergement</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Sur ton propre serveur</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Jellyfin</span>Médiathèque personnelle</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Bibliothèque</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Tu choisis les fichiers importés</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Jellyfin</span>Selon tes fichiers et ta configuration</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Projet</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Dépôt privé</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Jellyfin</span>Site de Jellyfin</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="swap" id="comparer-comparison-streaming" data-showcase-panel="comparison:streaming" hidden="" style="--ps-dir: 1; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary); max-width: 720px">Un service de streaming propose son catalogue. Avec Prysm, tu pars des fichiers que tu possèdes déjà.</p>
+<div style="overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--border-subtle); background: var(--surface-raised)"><table class="showcase-comparison" role="table" aria-label="Comparaison de Prysm avec Streaming" style="width: 100%; border-collapse: collapse"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; width: 30%"><span style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">CRITÈRE</span></th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-headline)">Prysm</th>
+<th role="columnheader" scope="col" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)">Streaming</th>
+</tr>
+</thead><tbody role="rowgroup"><tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Tarifs</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Versions de test gratuites</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Streaming</span>Selon le service</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Ce que tu regardes</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Tes propres fichiers</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Streaming</span>Le catalogue du service</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Disponibilité des titres</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Selon les fichiers présents sur ton serveur</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Streaming</span>Selon le catalogue et les droits</td>
+</tr>
+<tr role="row" style="border-top: 1px solid var(--border-subtle)"><th role="rowheader" scope="row" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-body); font-weight: 600">Autres contenus</th>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; background: var(--surface-control); font: var(--text-callout)"><span aria-hidden="true" class="showcase-comparison-label">Prysm</span>Apps dédiées en développement</td>
+<td role="cell" style="padding: 16px 18px; text-align: left; vertical-align: top; font: var(--text-callout); color: var(--text-secondary)"><span aria-hidden="true" class="showcase-comparison-label">Streaming</span>Selon le service</td>
+</tr>
+</tbody></table></div>
+</div>
+<p style="margin: 0; font: var(--text-footnote); color: var(--text-secondary)">Consulte <a href="https://www.plex.tv/">Plex</a> et <a href="https://jellyfin.org/">Jellyfin</a> pour leurs tarifs, conditions et applications disponibles. Les formules Plus présentent des exemples de la maquette.</p>
+<div class="cta-row" style="display: flex; gap: 10px; flex-wrap: wrap"><a class="ps-btn ps-btn--primary" href="/telechargements/">Voir les versions de test</a><a class="ps-btn" href="/tarifs/">Voir les tarifs</a></div>
+</section>
+</main>
+
+    <footer class="showcase-footer">
+  <div class="showcase-container showcase-footer-inner">
+    <div class="showcase-footer-main">
+      <div class="showcase-footer-brand">
+        <a href="/" aria-label="Prysm, accueil">
+          <img alt="" decoding="async" src="/assets/showcase/prysm-wordmark.svg" width="82" height="28">
+        </a>
+        <p>Ton serveur multimédia, chez toi. Films, musique et photos sur tous tes écrans.</p>
+      </div>
+
+      <nav class="showcase-footer-links" aria-label="Navigation du pied de page">
+        <div>
+          <p class="showcase-footer-label">Produit</p>
+          <ul role="list">
+            <li><a href="/applications/">Les apps</a></li>
+            <li><a href="/serveur/">Prysm Server</a></li>
+            <li><a href="/plus/">Prysm Plus</a></li>
+            <li><a href="/tarifs/">Tarifs</a></li>
+            <li><a href="/comparer/">Comparer</a></li>
+            <li><a href="/telechargements/">Télécharger</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Ressources</p>
+          <ul role="list">
+            <li><a href="/aide/">Centre d’aide</a></li>
+            <li><a href="/nouveautes/">Nouveautés</a></li>
+            <li><a href="/code-source/">Architecture</a></li>
+            <li><a href="/presse/">Presse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Compte</p>
+          <ul role="list">
+            <li><a href="/commencer/">Démo d’inscription</a></li>
+            <li><a href="/mon-compte/">Mon compte</a></li>
+            <li><a href="/bientot/">Avant lancement</a></li>
+            <li><a href="/aide/">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="showcase-footer-meta">
+      <div class="showcase-footer-legal">
+        <p>© 2026 Prysm · Fait à Montpellier</p>
+        <a href="/informations-legales/#mentions">Mentions légales</a>
+        <a href="/informations-legales/#confidentialite">Confidentialité</a>
+        <a href="/informations-legales/#cgv">Offres</a>
+      </div>
+      <div class="showcase-footer-controls">
+        <label hidden>
+          Sons de l’interface
+          <button aria-checked="false" class="ps-switch" data-showcase-sound role="switch" type="button"></button>
+        </label>
+        <button aria-pressed="false" class="ps-btn ps-btn--sm" data-motion-toggle hidden type="button">Mettre les animations en pause</button>
+        <a class="link-up" data-showcase-top href="#haut-page">
+          Revenir en haut
+          <svg aria-hidden="true" fill="none" height="14" viewBox="0 0 24 24" width="14"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <button aria-label="Revenir en haut" class="ps-btn ps-btn--icon to-top" data-showcase-top="" data-showcase-top-reveal="" hidden="" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+</button>
+
+    <div class="showcase-status sr" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

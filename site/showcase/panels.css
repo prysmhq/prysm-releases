@@ -1,0 +1,194 @@
+.showcase-comparison-label {
+  display: none;
+}
+
+.showcase-plus .showcase-plus-module {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 980px) {
+  .showcase-plus .showcase-plus-module {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .showcase-plus .showcase-plus-module > .showcase-plus-preview {
+    order: -1;
+  }
+}
+
+@media (max-width: 860px) {
+  .showcase-mon-compte .acc-side {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 132px), 1fr));
+    gap: 6px;
+    overflow: visible;
+  }
+
+  .showcase-mon-compte .acc-tab {
+    min-inline-size: 0;
+    padding: 8px 12px;
+    gap: 8px;
+    line-height: 1.25;
+  }
+
+  .showcase-mon-compte .acc-tab svg {
+    flex: none;
+  }
+}
+
+@media (max-width: 720px) {
+  :is(.showcase-plus, .showcase-tarifs, .showcase-comparer, .showcase-commencer,
+      .showcase-compte-pret, .showcase-mon-compte, .showcase-presse,
+      .showcase-informations-legales, .showcase-serveur) :is(.ps-btn--sm, .ps-seg button, .toc-link) {
+    min-block-size: 44px;
+  }
+
+  .showcase-plus button.ps-chip {
+    min-block-size: 44px;
+  }
+
+  .showcase-plus .ps-switch {
+    min-block-size: 44px;
+    border-block: 6.5px solid transparent;
+    background-clip: padding-box;
+  }
+
+  .showcase-comparison {
+    display: block;
+  }
+
+  .showcase-comparison thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .showcase-comparison tbody {
+    display: grid;
+  }
+
+  .showcase-comparison tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .showcase-comparison tbody tr:first-child {
+    border-block-start: 0 !important;
+  }
+
+  .showcase-comparison tbody th {
+    grid-column: 1 / -1;
+    padding: 14px 14px 0 !important;
+  }
+
+  .showcase-comparison tbody td {
+    overflow-wrap: anywhere;
+    padding: 8px 14px 14px !important;
+    background: transparent !important;
+    line-height: 1.4 !important;
+  }
+
+  .showcase-comparison-label {
+    display: block;
+    margin-block-end: 4px;
+    color: var(--text-secondary);
+    font: var(--text-footnote);
+  }
+
+  .showcase-plan-matrix {
+    table-layout: fixed;
+  }
+
+  .showcase-plan-matrix :is(th, td) {
+    padding: 12px 8px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .showcase-plan-matrix thead th:first-child {
+    inline-size: 50%;
+  }
+
+  .showcase-plan-matrix thead th:not(:first-child) {
+    inline-size: 25% !important;
+    padding-inline: 6px !important;
+    font: var(--text-footnote) !important;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 640px) {
+  .showcase-plus .showcase-modules-nav {
+    position: static !important;
+  }
+
+  .showcase-plus .showcase-modules-nav nav {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 106px), 1fr));
+    width: min(100%, 400px);
+    border-radius: var(--radius-xl) !important;
+    overflow: visible !important;
+  }
+
+  .showcase-plus .showcase-modules-nav .ps-chip {
+    justify-content: center;
+    min-block-size: 44px;
+    padding-inline: 8px;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .showcase-commencer .steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .showcase-commencer .steps li {
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    padding: 8px 4px;
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .showcase-commencer .step-dot {
+    inline-size: 24px;
+    block-size: 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .showcase-serveur .showcase-install .ps-seg-thumb {
+    display: none;
+  }
+
+  .showcase-serveur .showcase-install .ps-seg:has(.ps-seg-thumb) button[aria-pressed="true"] {
+    background: var(--ink);
+    box-shadow: var(--shadow-thumb);
+  }
+}
+
+@media (forced-colors: active) {
+  .prysm-showcase .showcase-main .ps-seg-thumb {
+    visibility: hidden;
+  }
+
+  .prysm-showcase .showcase-main :is(.ps-chip, .ps-seg > button, .acc-tab, .platform-selector > button)[aria-pressed="true"],
+  .prysm-showcase :is(.nav-link, .nav-sheet-links a, .app-subnav a):is([aria-current="page"], [aria-current="location"]),
+  .prysm-showcase .acc-tab[aria-current="true"] {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    border-color: Highlight;
+    color: HighlightText;
+  }
+
+  .prysm-showcase :is(.ps-chip, .ps-seg > button, .acc-tab, .platform-selector > button, .nav-link, .nav-sheet-links a):focus-visible {
+    outline: 2px solid CanvasText;
+    outline-offset: 3px;
+  }
+}

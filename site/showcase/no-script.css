@@ -1,0 +1,25 @@
+.prysm-showcase :is([data-filter-enhancement], [data-filter-choice]) {
+  display: none !important;
+}
+
+@media (max-width: 1080px) {
+  .prysm-showcase .site-header { position: static; }
+
+  .prysm-showcase .nav-bar {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: var(--showcase-nav-height);
+    padding-block: 10px;
+  }
+
+  .prysm-showcase .nav-links {
+    display: flex;
+    flex-basis: 100%;
+    order: 2;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .prysm-showcase .nav-menu { display: none !important; }
+  .prysm-showcase .nav-architecture { display: inline-flex; }
+}

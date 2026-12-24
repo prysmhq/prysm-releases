@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <meta name="color-scheme" content="dark">
+  <title>Architecture — Prysm</title>
+  <meta name="description" content="Découvre comment le serveur et les applications Prysm sont organisés.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Prysm">
+  <meta property="og:title" content="Architecture — Prysm">
+  <meta property="og:description" content="Découvre comment le serveur et les applications Prysm sont organisés.">
+  <meta property="og:image" content="/assets/social-card.svg">
+  <link rel="icon" href="/assets/showcase/prysm-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/showcase/fonts.css">
+  <link rel="stylesheet" href="/showcase/design-system.css">
+  <link rel="stylesheet" href="/showcase/reference.css">
+  <link rel="stylesheet" href="/showcase/site.css">
+  <link rel="stylesheet" href="/showcase/media.css">
+  <link rel="stylesheet" href="/showcase/panels.css">
+  
+  <noscript><link rel="stylesheet" href="/showcase/no-script.css"></noscript>
+  <script type="module" src="/showcase.js"></script>
+  
+</head>
+<body>
+  <div class="ps-app prysm-showcase">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div aria-hidden="true" id="haut-page"></div>
+<header class="site-header" data-open="false" data-scrolled="false" tabindex="-1">
+<nav class="showcase-container nav-bar" aria-label="Navigation principale">
+<a aria-label="Prysm, accueil" class="nav-logo" href="/"><img alt="Prysm" decoding="async" src="/assets/showcase/prysm-wordmark.svg" height="26"/></a>
+<div class="nav-links">
+  <a class="nav-link" data-nav-link="" href="/applications/">Apps</a>
+  <a class="nav-link" data-nav-link="" href="/serveur/">Serveur</a>
+  <a class="nav-link" data-nav-link="" href="/plus/">Prysm Plus</a>
+  <a class="nav-link" data-nav-link="" href="/tarifs/">Tarifs</a>
+  <a class="nav-link" data-nav-link="" href="/nouveautes/">Nouveautés</a>
+  <a class="nav-link" data-nav-link="" href="/aide/">Aide</a>
+  <a class="nav-link" data-nav-link="" href="/telechargements/">Télécharger</a>
+</div>
+<div class="nav-actions">
+<a aria-label="Architecture de Prysm" class="ps-btn ps-btn--sm ps-btn--icon nav-architecture" href="/code-source/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+</a>
+<a aria-label="Mon compte" class="ps-btn ps-btn--sm ps-btn--icon" href="/mon-compte/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><circle cx="12" cy="8" r="4"></circle><path d="M4 20.5c.9-3.9 4-6 8-6s7.1 2.1 8 6"></path></svg>
+</a>
+<a class="ps-btn ps-btn--sm ps-btn--primary nav-cta" href="/commencer/">Voir la démo</a>
+<button aria-controls="menu-mobile" aria-expanded="false" aria-label="Ouvrir le menu" class="ps-btn ps-btn--sm ps-btn--icon nav-menu" data-showcase-menu="" disabled type="button">
+<span class="icon-swap" data-showcase-sheet="" hidden="" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</span>
+<span class="icon-swap" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+
+<nav aria-label="Navigation mobile" class="nav-sheet" id="menu-mobile" hidden="">
+  <div class="nav-sheet-links">
+    <a data-nav-link="" href="/applications/">Apps</a>
+    <a data-nav-link="" href="/serveur/">Serveur</a>
+    <a data-nav-link="" href="/plus/">Prysm Plus</a>
+    <a data-nav-link="" href="/tarifs/">Tarifs</a>
+    <a data-nav-link="" href="/nouveautes/">Nouveautés</a>
+    <a data-nav-link="" href="/aide/">Aide</a>
+    <a data-nav-link="" href="/telechargements/">Télécharger</a>
+  </div>
+  <div class="nav-sheet-actions">
+    <a class="ps-btn" aria-current="page" data-nav-link="" href="/code-source/">Architecture</a>
+    <a class="ps-btn ps-btn--primary" data-nav-link="" href="/commencer/">Voir la démo</a>
+  </div>
+</nav>
+</header>
+
+    <main class="showcase-main showcase-code-source" id="contenu" tabindex="-1">
+<section class="showcase-container vitrine-hero">
+<p class="fade-up vitrine-hero-label">Code source</p>
+<h1 class="fade-up showcase-display">Dans le dépôt Prysm.</h1>
+<p class="fade-up-2 vitrine-hero-lead">Le dépôt privé Prysm regroupe le serveur, les applications et leurs composants communs.</p>
+<div class="fade-up-3 cta-row">
+<a class="ps-btn ps-btn--primary ps-btn--lg" href="https://github.com/prysmhq/prysm"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewbox="0 0 24 24" width="20"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+<span>Dépôt GitHub privé</span></a>
+<a class="ps-btn ps-btn--lg" href="#contribuer">Voir comment contribuer</a>
+</div>
+</section>
+<section class="vitrine-content" aria-labelledby="code-organisation">
+    <div class="vitrine-section-head"><h2 id="code-organisation">Un projet, un dépôt.</h2></div>
+    <div class="vitrine-grid">
+      
+        <article class="vitrine-card vitrine-stack">
+          <div><h3>Le serveur</h3><code>platform/server/</code></div>
+          <p>Stockage, identité, API locale et installation.</p>
+          <div class="vitrine-filters"><span class="ps-tag ps-tag--outline">TypeScript</span> <span class="ps-tag ps-tag--outline">Rust</span></div>
+          <a href="https://github.com/prysmhq/prysm/tree/main/platform/server">Dépôt privé · accès requis</a>
+        </article>
+
+        <article class="vitrine-card vitrine-stack">
+          <div><h3>Les applications</h3><code>apps/</code></div>
+          <p>Les clients Drive, Photos, Cinéma, Musique, Admin et AI.</p>
+          <div class="vitrine-filters"><span class="ps-tag ps-tag--outline">Dart</span> <span class="ps-tag ps-tag--outline">Flutter</span> <span class="ps-tag ps-tag--outline">React</span></div>
+          <a href="https://github.com/prysmhq/prysm/tree/main/apps">Dépôt privé · accès requis</a>
+        </article>
+
+        <article class="vitrine-card vitrine-stack">
+          <div><h3>Les composants partagés</h3><code>packages/</code></div>
+          <p>Contrats, SDK et design system pour une expérience commune.</p>
+          <div class="vitrine-filters"><span class="ps-tag ps-tag--outline">Dart</span> <span class="ps-tag ps-tag--outline">TypeScript</span></div>
+          <a href="https://github.com/prysmhq/prysm/tree/main/packages">Dépôt privé · accès requis</a>
+        </article>
+    </div>
+  </section>
+  <section class="vitrine-content" id="contribuer">
+    <div class="vitrine-section-head"><h2>Contribuer avec un accès au dépôt.</h2></div>
+    <div class="vitrine-columns">
+      <ol class="vitrine-steps">
+        <li><strong>Clone le dépôt.</strong> Utilise le dépôt Prysm et tes droits GitHub existants.</li>
+        <li><strong>Repère le module concerné.</strong> Consulte ses sources, ses tests et les contrôles de la CI.</li>
+        <li><strong>Choisis une issue.</strong> Délimite un changement et les vérifications qui permettront de le valider.</li>
+        <li><strong>Ouvre une pull request.</strong> Décris le résultat et les vérifications effectuées.</li>
+      </ol>
+      <div class="vitrine-card vitrine-terminal">
+        <div><span>Terminal</span><button type="button" class="ps-btn ps-btn--sm" data-copy="git clone https://github.com/prysmhq/prysm.git" aria-live="polite" hidden>Copier</button></div>
+        <pre><code>git clone https://github.com/prysmhq/prysm.git
+cd prysm</code></pre>
+      </div>
+    </div>
+  </section>
+  <section class="vitrine-content" id="journal">
+    <div class="vitrine-section-head"><h2>Ce qui avance, semaine après semaine.</h2><a class="ps-btn" href="/nouveautes/">Toutes les nouveautés</a></div>
+    <ol class="vitrine-list vitrine-stack">
+      <li class="vitrine-card vitrine-entry">
+    <div>
+      <time datetime="2026-11-23">23 nov. 2026</time>
+      <span class="ps-tag ps-tag--outline">Vitrine</span>
+    </div>
+    <div>
+      <h3>La vitrine organise les téléchargements par appareil</h3>
+      <p>Serveur, ordinateur, téléphone, tablette, télévision et navigateur ont chacun leurs systèmes et leurs versions de test. Les fichiers disponibles gardent leur empreinte SHA-256.</p>
+      <div class="vitrine-entry-links">
+        <a href="/telechargements/">Choisir un appareil</a>
+        <a href="https://github.com/prysmhq/prysm/commit/0c398206ae838e0c0217e0dae4b8de1f0fa3638c"
+           aria-label="Voir le commit « La vitrine organise les téléchargements par appareil » dans le dépôt privé">Commit · accès requis</a>
+      </div>
+    </div>
+  </li>
+<li class="vitrine-card vitrine-entry">
+    <div>
+      <time datetime="2026-11-23">23 nov. 2026</time>
+      <span class="ps-tag ps-tag--outline">Vitrine</span>
+    </div>
+    <div>
+      <h3>Cinéma et Musique se montrent avec de vrais contenus</h3>
+      <p>Les aperçus de la vitrine utilisent des films publiés et un extrait musical sous licence ouverte. Les crédits accompagnent les contenus.</p>
+      <div class="vitrine-entry-links">
+        <a href="/applications/">Voir les aperçus</a>
+        <a href="https://github.com/prysmhq/prysm/commit/cd9d7da13b1ef36bf4438099da5f245a516e27f6"
+           aria-label="Voir le commit « Cinéma et Musique se montrent avec de vrais contenus » dans le dépôt privé">Commit · accès requis</a>
+      </div>
+    </div>
+  </li>
+<li class="vitrine-card vitrine-entry">
+    <div>
+      <time datetime="2026-11-23">23 nov. 2026</time>
+      <span class="ps-tag ps-tag--outline">Vitrine</span>
+    </div>
+    <div>
+      <h3>Une vitrine dédiée à l’écosystème Prysm</h3>
+      <p>Le site rassemble les pages des applications, le guide d’installation, l’aide en français et les démonstrations du compte et de Prysm Plus.</p>
+      <div class="vitrine-entry-links">
+        <a href="/projet/">Comprendre le projet</a>
+        <a href="https://github.com/prysmhq/prysm/commit/86ec186b0e9bb2bae37633ca06448457da7c498c"
+           aria-label="Voir le commit « Une vitrine dédiée à l’écosystème Prysm » dans le dépôt privé">Commit · accès requis</a>
+      </div>
+    </div>
+  </li>
+<li class="vitrine-card vitrine-entry">
+    <div>
+      <time datetime="2026-11-23">23 nov. 2026</time>
+      <span class="ps-tag ps-tag--outline">Applications</span>
+    </div>
+    <div>
+      <h3>Drive recherche dans les PDF et retrouve les partages</h3>
+      <p>Drive peut lire le texte des PDF autorisés et présente les fichiers partagés et les invitations reçues. La recherche dans les PDF est traitée par lots sur l’appareil.</p>
+      <div class="vitrine-entry-links">
+        <a href="/applications/drive/">Découvrir Drive</a>
+        <a href="https://github.com/prysmhq/prysm/commit/e7668e8ac25953673194429b850bc2d49a3ece37"
+           aria-label="Voir le commit « Drive recherche dans les PDF et retrouve les partages » dans le dépôt privé">Commit · accès requis</a>
+      </div>
+    </div>
+  </li>
+    </ol>
+  </section>
+  <section class="vitrine-content vitrine-card vitrine-support">
+    <div><h2>Où en est Prysm.</h2><p>Les priorités du projet et le périmètre des versions de test.</p></div>
+    <a class="ps-btn" href="/feuille-de-route/">Voir la feuille de route</a>
+  </section>
+</main>
+
+    <footer class="showcase-footer">
+  <div class="showcase-container showcase-footer-inner">
+    <div class="showcase-footer-main">
+      <div class="showcase-footer-brand">
+        <a href="/" aria-label="Prysm, accueil">
+          <img alt="" decoding="async" src="/assets/showcase/prysm-wordmark.svg" width="82" height="28">
+        </a>
+        <p>Ton serveur multimédia, chez toi. Films, musique et photos sur tous tes écrans.</p>
+      </div>
+
+      <nav class="showcase-footer-links" aria-label="Navigation du pied de page">
+        <div>
+          <p class="showcase-footer-label">Produit</p>
+          <ul role="list">
+            <li><a href="/applications/">Les apps</a></li>
+            <li><a href="/serveur/">Prysm Server</a></li>
+            <li><a href="/plus/">Prysm Plus</a></li>
+            <li><a href="/tarifs/">Tarifs</a></li>
+            <li><a href="/comparer/">Comparer</a></li>
+            <li><a href="/telechargements/">Télécharger</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Ressources</p>
+          <ul role="list">
+            <li><a href="/aide/">Centre d’aide</a></li>
+            <li><a href="/nouveautes/">Nouveautés</a></li>
+            <li><a href="/code-source/">Architecture</a></li>
+            <li><a href="/presse/">Presse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Compte</p>
+          <ul role="list">
+            <li><a href="/commencer/">Démo d’inscription</a></li>
+            <li><a href="/mon-compte/">Mon compte</a></li>
+            <li><a href="/bientot/">Avant lancement</a></li>
+            <li><a href="/aide/">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="showcase-footer-meta">
+      <div class="showcase-footer-legal">
+        <p>© 2026 Prysm · Fait à Montpellier</p>
+        <a href="/informations-legales/#mentions">Mentions légales</a>
+        <a href="/informations-legales/#confidentialite">Confidentialité</a>
+        <a href="/informations-legales/#cgv">Offres</a>
+      </div>
+      <div class="showcase-footer-controls">
+        <label hidden>
+          Sons de l’interface
+          <button aria-checked="false" class="ps-switch" data-showcase-sound role="switch" type="button"></button>
+        </label>
+        <button aria-pressed="false" class="ps-btn ps-btn--sm" data-motion-toggle hidden type="button">Mettre les animations en pause</button>
+        <a class="link-up" data-showcase-top href="#haut-page">
+          Revenir en haut
+          <svg aria-hidden="true" fill="none" height="14" viewBox="0 0 24 24" width="14"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <button aria-label="Revenir en haut" class="ps-btn ps-btn--icon to-top" data-showcase-top="" data-showcase-top-reveal="" hidden="" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+</button>
+
+    <div class="showcase-status sr" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

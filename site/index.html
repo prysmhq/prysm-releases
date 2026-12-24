@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <meta name="color-scheme" content="dark">
+  <title>Ton serveur multimédia, chez toi — Prysm</title>
+  <meta name="description" content="Retrouve tes films, ta musique, tes photos et tes fichiers sur ton propre serveur.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Prysm">
+  <meta property="og:title" content="Ton serveur multimédia, chez toi — Prysm">
+  <meta property="og:description" content="Retrouve tes films, ta musique, tes photos et tes fichiers sur ton propre serveur.">
+  <meta property="og:image" content="/assets/social-card.svg">
+  <link rel="icon" href="/assets/showcase/prysm-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/showcase/fonts.css">
+  <link rel="stylesheet" href="/showcase/design-system.css">
+  <link rel="stylesheet" href="/showcase/reference.css">
+  <link rel="stylesheet" href="/showcase/site.css">
+  <link rel="stylesheet" href="/showcase/media.css">
+  <link rel="stylesheet" href="/showcase/panels.css">
+  
+  <noscript><link rel="stylesheet" href="/showcase/no-script.css"></noscript>
+  <script type="module" src="/showcase.js"></script>
+  
+</head>
+<body>
+  <div class="ps-app prysm-showcase">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div aria-hidden="true" id="haut-page"></div>
+<header class="site-header" data-open="false" data-scrolled="false" tabindex="-1">
+<nav class="showcase-container nav-bar" aria-label="Navigation principale">
+<a aria-label="Prysm, accueil" class="nav-logo" href="/"><img alt="Prysm" decoding="async" src="/assets/showcase/prysm-wordmark.svg" height="26"/></a>
+<div class="nav-links">
+  <a class="nav-link" data-nav-link="" href="/applications/">Apps</a>
+  <a class="nav-link" data-nav-link="" href="/serveur/">Serveur</a>
+  <a class="nav-link" data-nav-link="" href="/plus/">Prysm Plus</a>
+  <a class="nav-link" data-nav-link="" href="/tarifs/">Tarifs</a>
+  <a class="nav-link" data-nav-link="" href="/nouveautes/">Nouveautés</a>
+  <a class="nav-link" data-nav-link="" href="/aide/">Aide</a>
+  <a class="nav-link" data-nav-link="" href="/telechargements/">Télécharger</a>
+</div>
+<div class="nav-actions">
+<a aria-label="Architecture de Prysm" class="ps-btn ps-btn--sm ps-btn--icon nav-architecture" href="/code-source/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+</a>
+<a aria-label="Mon compte" class="ps-btn ps-btn--sm ps-btn--icon" href="/mon-compte/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><circle cx="12" cy="8" r="4"></circle><path d="M4 20.5c.9-3.9 4-6 8-6s7.1 2.1 8 6"></path></svg>
+</a>
+<a class="ps-btn ps-btn--sm ps-btn--primary nav-cta" href="/commencer/">Voir la démo</a>
+<button aria-controls="menu-mobile" aria-expanded="false" aria-label="Ouvrir le menu" class="ps-btn ps-btn--sm ps-btn--icon nav-menu" data-showcase-menu="" disabled type="button">
+<span class="icon-swap" data-showcase-sheet="" hidden="" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</span>
+<span class="icon-swap" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+
+<nav aria-label="Navigation mobile" class="nav-sheet" id="menu-mobile" hidden="">
+  <div class="nav-sheet-links">
+    <a data-nav-link="" href="/applications/">Apps</a>
+    <a data-nav-link="" href="/serveur/">Serveur</a>
+    <a data-nav-link="" href="/plus/">Prysm Plus</a>
+    <a data-nav-link="" href="/tarifs/">Tarifs</a>
+    <a data-nav-link="" href="/nouveautes/">Nouveautés</a>
+    <a data-nav-link="" href="/aide/">Aide</a>
+    <a data-nav-link="" href="/telechargements/">Télécharger</a>
+  </div>
+  <div class="nav-sheet-actions">
+    <a class="ps-btn" data-nav-link="" href="/code-source/">Architecture</a>
+    <a class="ps-btn ps-btn--primary" data-nav-link="" href="/commencer/">Voir la démo</a>
+  </div>
+</nav>
+</header>
+
+    <main class="showcase-main showcase-accueil" data-showcase-interactive="" id="contenu" tabindex="-1">
+<!-- HERO -->
+<section style="position: relative">
+<div class="showcase-container home-hero-layout"><div class="home-hero-copy"><a class="ps-pill" href="/bientot/" style="text-decoration: none; gap: 8px; padding: 0 14px">
+<span>Lancement prévu <time datetime="2027-02">début février 2027</time></span><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a><h1 class="home-hero-title">Tes films, ta musique, tes photos. Chez toi.</h1><p class="home-hero-lead">Prysm transforme un ordinateur de ta maison en serveur personnel. Tes fichiers, photos et médias restent sur ton propre serveur et les apps te donnent accès à ta bibliothèque.</p>
+<div class="cta-row home-hero-actions">
+<a class="ps-btn ps-btn--primary ps-btn--lg" href="/telechargements/">Voir les versions de test</a>
+<a class="ps-btn ps-btn--lg" href="/code-source/"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="20"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+<span>Découvrir l’architecture</span></a>
+</div>
+</div>
+<!-- Product shot -->
+<div class="fade-up-3 home-hero-stage">
+<div class="tilt" style="position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-2xl); overflow: hidden; border: 1px solid var(--border-default); box-shadow: var(--shadow-hero); background: var(--surface-sunken); text-align: left">
+<div class="swap" data-showcase-slide="0" style="--ps-dir: 1; position: absolute; inset: 0">
+<div class="media-cinema-screen">
+    <img class="media-cinema-backdrop" src="/assets/showcase/media/charade-hero.webp" alt="" loading="eager" decoding="async">
+    <div class="media-cinema-caption">
+      <p class="media-kicker">Prysm Cinéma</p>
+      <p class="media-feature-title">Charade</p>
+      <p class="media-detail">1963 · Stanley Donen</p>
+      <a class="ps-btn ps-btn--primary ps-btn--sm" href="/applications/#cinema">Découvrir Cinéma</a>
+    </div>
+    <div class="media-screen-posters" aria-hidden="true">
+      <img class="media-poster" src="/assets/showcase/media/night-of-the-living-dead.webp" alt="" loading="lazy" decoding="async">
+<img class="media-poster" src="/assets/showcase/media/the-gold-rush.webp" alt="" loading="lazy" decoding="async">
+<img class="media-poster" src="/assets/showcase/media/the-general.webp" alt="" loading="lazy" decoding="async">
+    </div>
+  </div>
+</div>
+<div class="swap" data-showcase-slide="1" hidden="" style="--ps-dir: 1; position: absolute; inset: 0">
+<div class="media-music-screen">
+    <img class="media-album-cover" src="/assets/showcase/media/josh-woodward-ashes.webp" alt="" loading="lazy" decoding="async">
+    <div class="media-music-copy">
+      <p class="media-kicker">Prysm Musique</p>
+      <p class="media-feature-title">Together On Our Own</p>
+      <p class="media-detail">Josh Woodward · Ashes</p>
+      <a class="ps-btn ps-btn--primary ps-btn--sm" href="/applications/#musique">Écouter un extrait</a>
+    </div>
+  </div>
+</div>
+<div class="swap" data-showcase-slide="2" hidden="" style="--ps-dir: 1; position: absolute; inset: 0">
+<div style="position: absolute; inset: 0; display: flex; background: var(--bg-200)">
+<div class="home-photo-sidebar" style="width: 25%; padding: 4% 2.4%; flex-direction: column; gap: 6px; background: var(--surface-panel); border-right: 1px solid var(--border-subtle)">
+<p style="margin: 0 0 8px; font: var(--text-kicker); letter-spacing: 0.1em; color: var(--text-tertiary)">PHOTOS</p>
+<span style="padding: 8px 10px; border-radius: var(--radius-sm); background: var(--action-primary); color: var(--text-on-accent); font: var(--text-callout)">Photothèque</span>
+<span style="padding: 8px 10px; font: var(--text-callout); color: var(--text-secondary)">Pour toi</span>
+<span style="padding: 8px 10px; font: var(--text-callout); color: var(--text-secondary)">Albums</span>
+<span style="padding: 8px 10px; font: var(--text-callout); color: var(--text-secondary)">Sauvegarde</span>
+</div>
+<div style="flex: 1; padding: 3.6%; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><div><p style="margin: 0; font-size: clamp(14px, 2vw, 26px); font-weight: 800; letter-spacing: -0.03em">Samedi 8 août 2026</p>
+<p class="hide-sm" style="margin: 2px 0 0; font: var(--text-subhead); color: var(--text-secondary)">Milos · 46 photos</p>
+</div>
+<span class="ps-pill hide-sm"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M7 18h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.2 9.6 4.3 4.3 0 0 0 7 18z"></path></svg>
+<span>Sauvegardé</span></span></div>
+<div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 3px; border-radius: var(--radius-md); overflow: hidden"><img loading="lazy" alt="" decoding="async" height="629" src="/assets/showcase/cote-egee.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 20% 50%" width="1120"/><img loading="lazy" alt="" decoding="async" height="960" src="/assets/showcase/highlands.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%" width="1440"/><img loading="lazy" alt="" decoding="async" height="705" src="/assets/showcase/labrador-portrait.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%" width="880"/><img loading="lazy" alt="" decoding="async" height="742" src="/assets/showcase/foret-lac.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%" width="1120"/><img loading="lazy" alt="" decoding="async" height="1052" src="/assets/showcase/ville-nocturne.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%" width="1120"/><img loading="lazy" alt="" decoding="async" height="629" src="/assets/showcase/cote-egee.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 80% 60%" width="1120"/><img loading="lazy" alt="" decoding="async" height="960" src="/assets/showcase/highlands.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 10% 50%" width="1440"/><img loading="lazy" alt="" decoding="async" height="705" src="/assets/showcase/labrador-portrait.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 20% 70%" width="880"/><img loading="lazy" alt="" decoding="async" height="742" src="/assets/showcase/foret-lac.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 90% 40%" width="1120"/><img loading="lazy" alt="" decoding="async" height="1052" src="/assets/showcase/ville-nocturne.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%" width="1120"/><img loading="lazy" alt="" decoding="async" height="629" src="/assets/showcase/cote-egee.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 10% 30%" width="1120"/><img loading="lazy" alt="" decoding="async" height="960" src="/assets/showcase/highlands.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 90% 50%" width="1440"/><img loading="lazy" alt="" decoding="async" height="705" src="/assets/showcase/labrador-portrait.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 30% 30%" width="880"/><img loading="lazy" alt="" decoding="async" height="742" src="/assets/showcase/foret-lac.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%" width="1120"/><img loading="lazy" alt="" decoding="async" height="1052" src="/assets/showcase/ville-nocturne.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% 20%" width="1120"/><img loading="lazy" alt="" decoding="async" height="629" src="/assets/showcase/cote-egee.webp" style="width: 100%; height: 100%; object-fit: cover; object-position: 60% 80%" width="1120"/></div>
+</div>
+</div>
+</div>
+</div>
+<div aria-label="Aperçus" class="home-preview-options" role="group">
+<button aria-pressed="true" class="ps-chip" data-showcase-slide-to="0" type="button"><img alt="" decoding="async" src="/assets/showcase/cinema-icon.svg" style="width: 18px; height: 18px"/>Cinéma</button>
+<button aria-pressed="false" class="ps-chip" data-showcase-slide-to="1" type="button"><img alt="" decoding="async" src="/assets/showcase/music-icon.svg" style="width: 18px; height: 18px"/>Musique</button>
+<button aria-pressed="false" class="ps-chip" data-showcase-slide-to="2" type="button"><img alt="" decoding="async" src="/assets/showcase/photos-icon.svg" style="width: 18px; height: 18px"/>Photos</button>
+</div>
+<!-- floating phone -->
+</div>
+</div>
+</section>
+
+<!-- FAMILLE -->
+<section id="apps" style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px)">
+<div class="showcase-container" style="display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">La famille Prysm</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Une forme par app. La même lumière.</h2>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary)">Chaque app a son symbole et retrouve la même maison : ton serveur. Découvre le rôle de chacune et les versions disponibles pour tes appareils.</p>
+</div>
+<div class="reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px">
+<a class="lift" href="/applications/cinema/" style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--text-primary)">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/cinema-icon.svg" style="width: 64px; height: 64px; border-radius: var(--radius-lg)"/>
+<div><p style="margin: 0; font: var(--text-headline)">Prysm Cinéma</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Ta collection de films, séries et vidéos personnelles. Une version de test est disponible sur Android TV.</p>
+</div>
+<span class="link-arrow" style="margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+<a class="lift" href="/applications/music/" style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--text-primary)">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/music-icon.svg" style="width: 64px; height: 64px; border-radius: var(--radius-lg)"/>
+<div><p style="margin: 0; font: var(--text-headline)">Prysm Musique</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Ta bibliothèque audio et tes playlists, dans une application en développement.</p>
+</div>
+<span class="link-arrow" style="margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+<a class="lift" href="/applications/photos/" style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--text-primary)">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/photos-icon.svg" style="width: 64px; height: 64px; border-radius: var(--radius-lg)"/>
+<div><p style="margin: 0; font: var(--text-headline)">Prysm Photos</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Tes photos et tes albums sur ton serveur. L’import est en cours de validation.</p>
+</div>
+<span class="link-arrow" style="margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+<a class="lift" href="/applications/admin/" style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--text-primary)">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/admin-icon.svg" style="width: 64px; height: 64px; border-radius: var(--radius-lg)"/>
+<div><p style="margin: 0; font: var(--text-headline)">Prysm Admin</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Associe ton serveur et retrouve ses membres, ses appareils et son stockage. Une version de test est disponible sur Android.</p>
+</div>
+<span class="link-arrow" style="margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+<a class="lift" href="/applications/drive/" style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--text-primary)">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/drive-icon.svg" style="width: 64px; height: 64px; border-radius: var(--radius-lg)"/>
+<div><p style="margin: 0; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font: var(--text-headline)">Prysm Drive<span class="ps-tag">BIENTÔT</span></p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Tes fichiers et dossiers sur ton serveur. Le client est en développement.</p>
+</div>
+<span class="link-arrow" style="margin-top: auto; display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+</div>
+<a class="lift" href="/applications/ai/" style="background: var(--violet-subtle); border: 1px solid var(--border-subtle); border-radius: var(--radius-2xl); padding: clamp(24px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 28px; align-items: center; text-decoration: none; color: var(--text-primary)">
+<div aria-hidden="true" class="ps-presence" data-state="ecoute" style="flex: none"></div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><img alt="Prysm AI" decoding="async" loading="lazy" src="/assets/showcase/ai-wordmark.svg" style="height: 28px; width: auto"/><span class="ps-tag">EN PRÉPARATION</span></div>
+<p style="margin: 0; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.15; font-weight: 800; letter-spacing: -0.03em">Une aide facultative pour tes contenus.</p>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Prysm AI est en développement. L’assistant dépend du modèle configuré et peut consulter les ressources auxquelles ton compte a accès.</p>
+</div>
+<span class="ps-btn">En savoir plus<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</span>
+</a>
+</div>
+</section>
+
+<!-- JOURNEE -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(24px, 4vw, 56px)">
+<div class="showcase-container" style="display: flex; flex-direction: column; gap: 24px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Une journée avec Prysm</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Du réveil au film du soir.</h2>
+</div>
+<div class="day-grid reveal stagger" aria-label="Une journée avec Prysm">
+  <article class="day-card" id="story-0">
+    <div class="day-copy">
+      <p class="day-meta"><time datetime="07:45">07:45</time><span>Prysm Photos</span></p>
+      <h3>Tes photos retrouvent leur place.</h3>
+      <p>Importe une sélection dans Prysm Photos et retrouve-la sur ton serveur. Garde une copie séparée de tes originaux.</p>
+    </div>
+    <div class="day-photo-grid" aria-hidden="true">
+      <img alt="" decoding="async" loading="lazy" src="/assets/showcase/cote-egee.webp" width="1120" height="629">
+      <img alt="" decoding="async" loading="lazy" src="/assets/showcase/highlands.webp" width="1440" height="960">
+      <img alt="" decoding="async" loading="lazy" src="/assets/showcase/labrador-portrait.webp" width="880" height="705">
+    </div>
+  </article>
+  <article class="day-card" id="story-1">
+    <div class="day-copy">
+      <p class="day-meta"><time datetime="08:30">08:30</time><span>Prysm Musique</span></p>
+      <h3>Ta musique t’attend.</h3>
+      <p>Retrouve les morceaux et playlists de ta bibliothèque sur ton serveur.</p>
+    </div>
+    <a class="day-album" href="/applications/#musique">
+      <img alt="" decoding="async" loading="lazy" src="/assets/showcase/media/josh-woodward-ashes.webp" width="640" height="640">
+      <span><strong>Together On Our Own</strong><small>Écouter un extrait</small></span>
+    </a>
+  </article>
+  <article class="day-card" id="story-2">
+    <div class="day-copy">
+      <p class="day-meta"><time datetime="20:45">20:45</time><span>Prysm Cinéma</span></p>
+      <h3>Le film du soir, au salon.</h3>
+      <p>Choisis un film de ta bibliothèque sur Android TV. La reprise dépend de l’appareil et du fichier.</p>
+    </div>
+    <div class="day-film">
+      <img alt="" decoding="async" loading="lazy" src="/assets/showcase/media/charade-hero.webp">
+      <span>Charade</span>
+    </div>
+  </article>
+  <article class="day-card" id="story-3">
+    <div class="day-copy">
+      <p class="day-meta"><time datetime="23:10">23:10</time><span>Prysm AI · Démo</span></p>
+      <h3>Une question sur ta bibliothèque.</h3>
+      <p>L’assistant est en préparation. Ses capacités dépendent du modèle et de la configuration.</p>
+    </div>
+    <div class="day-assistant">
+      <p>Où est le film du soir ?</p>
+      <p>Exemple de réponse · Retrouve-le dans Prysm Cinéma.</p>
+    </div>
+  </article>
+</div>
+</div>
+</section>
+
+<!-- SERVEUR / MONDE -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px); background: var(--surface-sunken)">
+<div class="showcase-container reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(40px, 6vw, 80px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Deux façons de parcourir</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Ce que tu as. Et tout le reste.</h2>
+<div aria-label="Mode de navigation" class="ps-seg" role="group" style="align-self: flex-start">
+<span aria-hidden="true" class="ps-seg-thumb"></span>
+<button aria-pressed="true" data-showcase-select="library:server" type="button">Serveur</button>
+<button aria-pressed="false" data-showcase-select="library:world" type="button">Monde</button>
+</div>
+<p class="showcase-note">Bibliothèque de démonstration · affiches originales.</p>
+<div class="swap" data-showcase-panel="library:server" style="--ps-dir: -1; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font: var(--text-headline)">Ta bibliothèque, prête à lire.</p>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary)">Un aperçu de tes films, séries et albums rangés avec des affiches, résumés et pochettes. Les fonctions varient selon l’app et l’appareil.</p>
+</div>
+<div class="swap" data-showcase-panel="library:world" hidden="" style="--ps-dir: 1; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font: var(--text-headline)">Des films à découvrir.</p>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary)">Retrouve une sélection de films sur TMDB.</p>
+</div>
+</div>
+<div>
+<div class="swap" data-showcase-panel="library:server" style="--ps-dir: -1">
+<ul class="media-posters" aria-label="Affiches de films">
+    <li><a class="media-poster-link" href="https://www.themoviedb.org/movie/4808">
+      <span class="media-poster-frame"><img class="media-poster" src="/assets/showcase/media/charade.webp" alt="" loading="lazy" decoding="async"></span>
+      <strong>Charade</strong><span class="media-poster-year">1963</span>
+    </a></li>
+<li><a class="media-poster-link" href="https://www.themoviedb.org/movie/10331">
+      <span class="media-poster-frame"><img class="media-poster" src="/assets/showcase/media/night-of-the-living-dead.webp" alt="" loading="lazy" decoding="async"></span>
+      <strong>La Nuit des morts-vivants</strong><span class="media-poster-year">1968</span>
+    </a></li>
+<li><a class="media-poster-link" href="https://www.themoviedb.org/movie/962">
+      <span class="media-poster-frame"><img class="media-poster" src="/assets/showcase/media/the-gold-rush.webp" alt="" loading="lazy" decoding="async"></span>
+      <strong>La Ruée vers l’or</strong><span class="media-poster-year">1925</span>
+    </a></li>
+<li><a class="media-poster-link" href="https://www.themoviedb.org/movie/961">
+      <span class="media-poster-frame"><img class="media-poster" src="/assets/showcase/media/the-general.webp" alt="" loading="lazy" decoding="async"></span>
+      <strong>Le Mécano de la « General »</strong><span class="media-poster-year">1926</span>
+    </a></li>
+  </ul>
+</div>
+<div class="swap" data-showcase-panel="library:world" hidden="" style="--ps-dir: 1">
+<div class="media-tmdb-links">
+    <p>Films connus à retrouver sur TMDB</p>
+    <ul><li><a href="https://www.themoviedb.org/movie/278">Les Évadés</a></li><li><a href="https://www.themoviedb.org/movie/238">Le Parrain</a></li><li><a href="https://www.themoviedb.org/movie/155">The Dark Knight</a></li><li><a href="https://www.themoviedb.org/movie/27205">Inception</a></li><li><a href="https://www.themoviedb.org/movie/157336">Interstellar</a></li></ul>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3 ETAPES -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px)">
+<div class="showcase-container" style="display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Installation</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Ton premier essai, pas à pas.</h2>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary)">Le guide te montre comment installer le serveur et associer tes appareils. Ton téléphone fait le lien.</p>
+</div>
+<div class="reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; align-items: stretch">
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<li style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 24px; display: flex; gap: 20px">
+<span style="font-size: 32px; font-weight: 800; letter-spacing: -0.05em; color: var(--text-tertiary); width: 36px; flex: none">1</span>
+<div><p style="margin: 0; font: var(--text-headline)">Installe Prysm Server</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Commence avec l’installateur de test pour Windows x64, puis ouvre l’assistant local.</p>
+</div>
+</li>
+<li style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 24px; display: flex; gap: 20px">
+<span style="font-size: 32px; font-weight: 800; letter-spacing: -0.05em; color: var(--text-tertiary); width: 36px; flex: none">2</span>
+<div><p style="margin: 0; font: var(--text-headline)">Scanne-le avec Prysm Admin</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Sur le même réseau que le serveur, utilise le QR code de l’assistant pour associer ton téléphone Android.</p>
+</div>
+</li>
+<li style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 24px; display: flex; gap: 20px">
+<span style="font-size: 32px; font-weight: 800; letter-spacing: -0.05em; color: var(--text-tertiary); width: 36px; flex: none">3</span>
+<div><p style="margin: 0; font: var(--text-headline)">Invite la maison</p>
+<p style="margin: 6px 0 0; font: var(--text-body); color: var(--text-secondary)">Crée les comptes dans Admin et règle leurs accès. Le catalogue indique quelles applications tu peux télécharger.</p>
+</div>
+</li>
+</ol>
+<aside class="setup-scan" aria-labelledby="setup-scan-title">
+  <a class="setup-scan-code" href="/installer/#etape-5" aria-label="Ouvrir le guide d’association">
+    <img src="/assets/showcase/qr-guide-association.png" alt="" width="328" height="328" decoding="async" loading="lazy">
+  </a>
+  <div class="setup-scan-copy">
+    <h3 id="setup-scan-title">Le guide sur ton téléphone</h3>
+    <p>Scanne le QR code pour ouvrir l’étape d’association. Prysm Admin utilise ensuite le code affiché par ton serveur.</p>
+    <a class="ps-btn ps-btn--sm" href="/installer/#etape-5">Voir l’étape d’association</a>
+  </div>
+</aside>
+</div>
+</div>
+</section>
+<!-- DISTANCE -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px); padding-top: 0">
+<div class="showcase-container">
+<div style="border-radius: var(--radius-2xl); border: 1px solid var(--border-subtle); overflow: hidden; position: relative; min-height: 460px; display: flex; align-items: flex-end">
+<img alt="" decoding="async" height="1052" loading="lazy" src="/assets/showcase/ville-nocturne.webp" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" width="1120"/>
+<div style="position: absolute; inset: 0; background: linear-gradient(0deg, var(--media-shade) 10%, transparent 85%), linear-gradient(90deg, var(--media-shade) 0%, transparent 70%)"></div>
+<div style="position: relative; padding: clamp(24px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; justify-content: space-between; width: 100%; box-sizing: border-box">
+<div style="max-width: 560px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; color: var(--text-secondary)">À LA MAISON</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Ton serveur, sur ton réseau.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; font-weight: 500; color: var(--text-secondary)">La V1 s’utilise sur le réseau de la maison. L’accès de l’extérieur n’est pas fourni clé en main.</p>
+<p style="margin: 0; font: var(--text-callout); color: var(--text-primary)">Prysm Connect, pour simplifier l’accès à distance, est à l’étude.</p>
+</div>
+<div class="hide-sm" style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: var(--radius-pill); background: var(--surface-bar); backdrop-filter: var(--blur-glass); -webkit-backdrop-filter: var(--blur-glass); border: 1px solid var(--border-default)">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><rect height="19" rx="2.5" width="10" x="7" y="2.5"></rect><path d="M11 18.5h2"></path></svg>
+<span style="width: 48px; border-top: 2px dashed var(--fill-4)"></span><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><rect height="10" rx="2" width="14" x="5" y="11"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+<span style="width: 48px; border-top: 2px dashed var(--fill-4)"></span><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>
+<span style="font: var(--text-callout)">Prysm-Maison</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PILIERS -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px); padding-top: 0">
+<div class="showcase-container" style="display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Pourquoi Prysm</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Ta maison, tes règles.</h2>
+</div>
+<div class="reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px">
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 14px"><span class="ps-icon-tile" style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--surface-control); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="20"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path></svg>
+</span><p style="margin: 0; font: var(--text-headline)">Ton serveur héberge tes fichiers</p>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Tes médias résident sur ton serveur. Les autorisations que tu accordes déterminent qui peut les consulter.</p>
+</div>
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 14px"><span style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--surface-control); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="20"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"></path><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.5 5.2"></path></svg>
+</span><p style="margin: 0; font: var(--text-headline)">Toute la famille</p>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Les comptes locaux et leurs droits d’accès se gèrent dans Prysm Admin.</p>
+</div>
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 14px"><span style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--surface-control); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="20"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"></path></svg>
+</span><p style="margin: 0; font: var(--text-headline)">Des réglages de lecture</p>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Dans Cinéma, la lecture de l’original et le transcodage dépendent du fichier, du lecteur et de l’appareil.</p>
+</div>
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 28px; display: flex; flex-direction: column; gap: 14px"><span style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: var(--surface-control); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="20"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg>
+</span><p style="margin: 0; font: var(--text-headline)">Bibliothèque bien rangée</p>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Prysm Cinéma peut utiliser un fournisseur de métadonnées configuré sur ton serveur pour présenter les titres.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- TECH -->
+<section style="border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); background: var(--surface-sunken)">
+<div class="showcase-container" style="padding-top: 40px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<p style="margin: 0; font: var(--text-headline)">Sous le capot</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="ps-chip">Go</span><span class="ps-chip">Flutter</span><span class="ps-chip">PostgreSQL</span><span class="ps-chip">HLS</span><span class="ps-chip">API REST</span><span class="ps-chip">Accès direct chiffré</span><span class="ps-chip">TMDB</span><span class="ps-chip">Suite *Arr</span>
+</div>
+<a class="link-arrow" href="/serveur/" style="display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Découvrir Prysm Server<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+</section>
+
+<!-- TARIFS TEASER -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px)">
+<div class="showcase-container reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; align-items: stretch">
+<div style="display: flex; flex-direction: column; gap: 16px; justify-content: center; padding-right: 24px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Tarifs</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Prysm Plus, en aperçu.</h2>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary)">Prysm est conçu pour fonctionner chez toi. La maquette Plus présente six services envisagés : accès distant (à l’étude), invitations familiales, partages, sauvegarde de configuration, automatisations et surveillance.</p>
+<a class="link-arrow" href="/tarifs/" style="display: inline-flex; gap: 6px; align-items: center; font: var(--text-callout); color: var(--text-primary)">Voir les tarifs en détail<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); border-color: var(--text-primary); padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; color: var(--text-secondary)">PRYSM PLUS</p>
+<p style="margin: 0; display: flex; align-items: baseline; gap: 8px"><span style="font: var(--text-metric)">5,99 €</span><span style="font: var(--text-subhead); color: var(--text-secondary)">par mois · ou 59,99 € par an · exemples</span></p>
+<span class="ps-tag" style="align-self: flex-start; background: var(--green-subtle); color: var(--text-primary)">ESSAI DE 30 JOURS ENVISAGÉ</span>
+<p style="margin: 0; font: var(--text-body); color: var(--text-secondary)">Les montants et les conditions de Prysm Plus sont indicatifs.</p>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section style="padding-top: clamp(44px, 6vw, 88px); padding-bottom: clamp(44px, 6vw, 88px); padding-top: 0">
+<div class="showcase-container reveal stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font: var(--text-kicker); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary)">Questions</p>
+<h2 style="margin: 0; font-size: clamp(27px, 3.5vw, 44px); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: var(--text-primary)">Bon à savoir.</h2>
+</div>
+<div style="display: flex; flex-direction: column">
+<details class="ps-disclosure" open="true"><summary>De quoi ai-je besoin pour commencer ?</summary><div class="ps-disclosure-b"><p style="margin: 0">D’un ordinateur Windows x64 pour le premier essai, de copies de tes fichiers et d’un téléphone Android pour associer Admin. Le guide indique les prérequis précis.</p>
+</div>
+</details>
+<details class="ps-disclosure"><summary>Combien coûte Prysm ?</summary><div class="ps-disclosure-b"><p style="margin: 0">Les versions de test du catalogue sont accessibles gratuitement. Les montants et l’essai Plus illustrent une offre envisagée.</p>
+</div>
+</details>
+<details class="ps-disclosure"><summary>Mes fichiers sont-ils envoyés quelque part ?</summary><div class="ps-disclosure-b"><p style="margin: 0">Tes médias sont hébergés sur ton serveur. Sur le réseau de la maison, ils vont directement du serveur à tes appareils. Des services facultatifs, comme un fournisseur de métadonnées, ont leur propre configuration.</p>
+</div>
+</details>
+<details class="ps-disclosure"><summary>Sur quels écrans fonctionne Prysm ?</summary><div class="ps-disclosure-b"><p style="margin: 0">Le catalogue propose Prysm Server pour Windows x64, Admin pour Android et Cinéma pour Android TV. Pour les autres appareils, consulte la page Compatibilité.</p>
+</div>
+</details>
+<details class="ps-disclosure"><summary>Que montre la démo Plus ?</summary><div class="ps-disclosure-b"><p style="margin: 0">La démo présente un essai envisagé de 30 jours et les formules mensuelle et annuelle. <a href="/aide/" style="color: var(--text-primary); text-decoration: underline">Toutes les réponses dans l’aide</a>.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+
+<!-- CTA FINAL -->
+<section style="padding-bottom: clamp(44px, 6vw, 88px)">
+<div class="showcase-container">
+<div style="background: var(--surface-raised); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); border-radius: var(--radius-2xl); padding: clamp(32px, 7vw, 88px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<img alt="" decoding="async" loading="lazy" src="/assets/showcase/prysm-symbol.svg" style="width: 64px; height: 64px"/>
+<h2 style="margin: 0; font-family: var(--font-serif); font-weight: 520; font-variation-settings: 'SOFT' 100, 'opsz' 144; line-height: 0.98; letter-spacing: -0.02em; color: var(--text-primary); font-size: clamp(40px, 6vw, 80px)">Essaie Prysm chez toi.</h2>
+<p style="margin: 0; font-size: clamp(16px, 1.4vw, 18px); line-height: 1.5; font-weight: 500; color: var(--text-secondary); max-width: 520px">Suis le guide avec la version de test Windows et garde tes originaux de côté pendant l’essai.</p>
+<div class="cta-row" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><a class="ps-btn ps-btn--primary ps-btn--lg" href="/telechargements/">Découvrir les versions de test</a><a class="ps-btn ps-btn--lg" href="/comparer/">Comparer avec les autres</a></div>
+<p style="margin: 0; font: var(--text-subhead); color: var(--text-secondary)">Avant le lancement, <a href="/bientot/" style="color: var(--text-primary); text-decoration: underline">suis l’avancement du projet</a>.</p>
+</div>
+</div>
+</section>
+</main>
+
+    <footer class="showcase-footer">
+  <div class="showcase-container showcase-footer-inner">
+    <div class="showcase-footer-main">
+      <div class="showcase-footer-brand">
+        <a href="/" aria-label="Prysm, accueil">
+          <img alt="" decoding="async" src="/assets/showcase/prysm-wordmark.svg" width="82" height="28">
+        </a>
+        <p>Ton serveur multimédia, chez toi. Films, musique et photos sur tous tes écrans.</p>
+      </div>
+
+      <nav class="showcase-footer-links" aria-label="Navigation du pied de page">
+        <div>
+          <p class="showcase-footer-label">Produit</p>
+          <ul role="list">
+            <li><a href="/applications/">Les apps</a></li>
+            <li><a href="/serveur/">Prysm Server</a></li>
+            <li><a href="/plus/">Prysm Plus</a></li>
+            <li><a href="/tarifs/">Tarifs</a></li>
+            <li><a href="/comparer/">Comparer</a></li>
+            <li><a href="/telechargements/">Télécharger</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Ressources</p>
+          <ul role="list">
+            <li><a href="/aide/">Centre d’aide</a></li>
+            <li><a href="/nouveautes/">Nouveautés</a></li>
+            <li><a href="/code-source/">Architecture</a></li>
+            <li><a href="/presse/">Presse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Compte</p>
+          <ul role="list">
+            <li><a href="/commencer/">Démo d’inscription</a></li>
+            <li><a href="/mon-compte/">Mon compte</a></li>
+            <li><a href="/bientot/">Avant lancement</a></li>
+            <li><a href="/aide/">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="showcase-footer-meta">
+      <div class="showcase-footer-legal">
+        <p>© 2026 Prysm · Fait à Montpellier</p>
+        <a href="/informations-legales/#mentions">Mentions légales</a>
+        <a href="/informations-legales/#confidentialite">Confidentialité</a>
+        <a href="/informations-legales/#cgv">Offres</a>
+      </div>
+      <div class="showcase-footer-controls">
+        <label hidden>
+          Sons de l’interface
+          <button aria-checked="false" class="ps-switch" data-showcase-sound role="switch" type="button"></button>
+        </label>
+        <button aria-pressed="false" class="ps-btn ps-btn--sm" data-motion-toggle hidden type="button">Mettre les animations en pause</button>
+        <a class="link-up" data-showcase-top href="#haut-page">
+          Revenir en haut
+          <svg aria-hidden="true" fill="none" height="14" viewBox="0 0 24 24" width="14"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <button aria-label="Revenir en haut" class="ps-btn ps-btn--icon to-top" data-showcase-top="" data-showcase-top-reveal="" hidden="" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+</button>
+
+    <div class="showcase-status sr" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

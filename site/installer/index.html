@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <meta name="color-scheme" content="dark">
+  <title>Installer PRYSM Server — Prysm</title>
+  <meta name="description" content="Le guide pour tester PRYSM Server sous Windows x64 : préparation, vérification, installation et association avec Admin Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Prysm">
+  <meta property="og:title" content="Installer PRYSM Server — Prysm">
+  <meta property="og:description" content="Le guide pour tester PRYSM Server sous Windows x64 : préparation, vérification, installation et association avec Admin Android.">
+  <meta property="og:image" content="/assets/social-card.svg">
+  <link rel="icon" href="/assets/showcase/prysm-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/showcase/fonts.css">
+  <link rel="stylesheet" href="/showcase/design-system.css">
+  <link rel="stylesheet" href="/showcase/reference.css">
+  <link rel="stylesheet" href="/showcase/site.css">
+  <link rel="stylesheet" href="/showcase/media.css">
+  <link rel="stylesheet" href="/showcase/panels.css">
+  <link rel="stylesheet" href="/styles.css">
+  <noscript><link rel="stylesheet" href="/showcase/no-script.css"></noscript>
+  <script type="module" src="/showcase.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="ps-app prysm-showcase">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div aria-hidden="true" id="haut-page"></div>
+<header class="site-header" data-open="false" data-scrolled="false" tabindex="-1">
+<nav class="showcase-container nav-bar" aria-label="Navigation principale">
+<a aria-label="Prysm, accueil" class="nav-logo" href="/"><img alt="Prysm" decoding="async" src="/assets/showcase/prysm-wordmark.svg" height="26"/></a>
+<div class="nav-links">
+  <a class="nav-link" data-nav-link="" href="/applications/">Apps</a>
+  <a class="nav-link" data-nav-link="" href="/serveur/">Serveur</a>
+  <a class="nav-link" data-nav-link="" href="/plus/">Prysm Plus</a>
+  <a class="nav-link" data-nav-link="" href="/tarifs/">Tarifs</a>
+  <a class="nav-link" data-nav-link="" href="/nouveautes/">Nouveautés</a>
+  <a class="nav-link" data-nav-link="" href="/aide/">Aide</a>
+  <a class="nav-link" data-nav-link="" href="/telechargements/">Télécharger</a>
+</div>
+<div class="nav-actions">
+<a aria-label="Architecture de Prysm" class="ps-btn ps-btn--sm ps-btn--icon nav-architecture" href="/code-source/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"></path></svg>
+</a>
+<a aria-label="Mon compte" class="ps-btn ps-btn--sm ps-btn--icon" href="/mon-compte/"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><circle cx="12" cy="8" r="4"></circle><path d="M4 20.5c.9-3.9 4-6 8-6s7.1 2.1 8 6"></path></svg>
+</a>
+<a class="ps-btn ps-btn--sm ps-btn--primary nav-cta" href="/commencer/">Voir la démo</a>
+<button aria-controls="menu-mobile" aria-expanded="false" aria-label="Ouvrir le menu" class="ps-btn ps-btn--sm ps-btn--icon nav-menu" data-showcase-menu="" disabled type="button">
+<span class="icon-swap" data-showcase-sheet="" hidden="" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</span>
+<span class="icon-swap" style="display: flex"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</span>
+</button>
+</div>
+</nav>
+
+<nav aria-label="Navigation mobile" class="nav-sheet" id="menu-mobile" hidden="">
+  <div class="nav-sheet-links">
+    <a data-nav-link="" href="/applications/">Apps</a>
+    <a data-nav-link="" href="/serveur/">Serveur</a>
+    <a data-nav-link="" href="/plus/">Prysm Plus</a>
+    <a data-nav-link="" href="/tarifs/">Tarifs</a>
+    <a data-nav-link="" href="/nouveautes/">Nouveautés</a>
+    <a data-nav-link="" href="/aide/">Aide</a>
+    <a data-nav-link="" href="/telechargements/">Télécharger</a>
+  </div>
+  <div class="nav-sheet-actions">
+    <a class="ps-btn" data-nav-link="" href="/code-source/">Architecture</a>
+    <a class="ps-btn ps-btn--primary" data-nav-link="" href="/commencer/">Voir la démo</a>
+  </div>
+</nav>
+</header>
+
+    <main class="showcase-main showcase-guide" id="contenu" tabindex="-1"><section class="page-intro install-intro">
+    <p class="eyebrow">Le guide d’installation</p>
+    <h1>Installer PRYSM,<br>pas à pas.</h1>
+    <p class="lead">Installez le serveur, associez Admin, puis faites votre premier essai.</p>
+    <div class="platform-selector" role="group" aria-label="Système du serveur">
+      <button type="button" data-platform="windows" aria-pressed="true">Windows x64</button>
+      <button type="button" data-platform="linux" aria-pressed="false">Linux</button>
+    </div>
+    <noscript><p><a class="text-link" href="/compatibilite/">Consulter les prérequis Linux</a></p></noscript>
+  </section>
+  <div class="platform-notice" data-linux hidden>
+    <p class="eyebrow">Linux</p>
+    <h2>Le serveur sur Linux</h2>
+    <p>Une installation Debian / Ubuntu est documentée dans le projet. Le catalogue public propose actuellement le serveur Windows x64.</p>
+    <a class="text-link" href="/compatibilite/">Voir la compatibilité <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="/telechargements/">Les téléchargements disponibles <span aria-hidden="true">↗</span></a>
+  </div>
+  <div data-windows>
+    <dl class="install-summary" aria-label="Équipement pour le premier essai">
+      <div><dt class="eyebrow">Serveur</dt><dd><strong>Windows 10 / 11</strong><span>x64 · Droits administrateur</span></dd></div>
+      <div><dt class="eyebrow">Téléphone</dt><dd><strong>Admin pour Android</strong><span>Même réseau que le serveur</span></dd></div>
+      <div><dt class="eyebrow">Version</dt><dd><strong>1.0.5 · Test</strong><span>Installateur non signé</span></dd></div>
+    </dl>
+    <section class="install-layout">
+      <aside class="install-sidebar" aria-label="Suivi de l’installation">
+        <div class="install-status">
+          <p class="eyebrow">Votre parcours</p>
+          <p class="install-progress" aria-live="polite">0 / 6 étapes cochées</p>
+          <p class="micro">Progression enregistrée dans ce navigateur.</p>
+          <p class="micro" data-checklist-storage-status role="status" hidden>La progression est disponible pendant cette visite.</p>
+        </div>
+        <div class="install-actions">
+          <a class="button button-light" href="https://jqb7xm06kbpcfag0.public.blob.vercel-storage.com/releases/server/1.0.5/a14575f09cdf0ff99e6c2587296779eab941ca2cc36b91f750b6e8f6f8339f41/Prysm-Server-Setup-1.0.5-x64.exe">Télécharger Server <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://prysm-downloads.vercel.app/downloads/prysm-admin-f33578cac7ad696dac11f4ceba3f40f501a413305cbc775feb411a9e5667ff4f.apk">Télécharger Admin <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/telechargements/">Vérifier les fichiers <span aria-hidden="true">↗</span></a>
+        </div>
+      </aside>
+      <ol class="install-steps" role="list">
+    <li id="etape-1">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">01</span><h2>Préparer un espace de test.</h2></div>
+        <label>
+          <input type="checkbox" data-step="0" aria-label="Marquer l’étape 1 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Choisissez un PC Windows 10 ou 11 x64 dédié, avec les droits administrateur. Utilisez des fichiers de test et gardez une copie indépendante de vos originaux. Le téléphone Android doit être connecté au même réseau local.</p>
+      
+      
+    </li>
+
+    <li id="etape-2">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">02</span><h2>Télécharger et vérifier.</h2></div>
+        <label>
+          <input type="checkbox" data-step="1" aria-label="Marquer l’étape 2 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Téléchargez Server pour Windows, puis comparez son empreinte SHA-256. L’installateur actuel est une version de test non signée : Windows peut afficher un avertissement. Une empreinte identique vérifie le fichier ; elle ne remplace pas une signature d’éditeur.</p>
+      <div class="checksum"><div><span class="eyebrow">Vérifier le fichier sous PowerShell</span><button type="button" class="copy-button" hidden data-copy="Get-FileHash .\Prysm-Server-Setup-1.0.5-x64.exe -Algorithm SHA256" aria-label="Copier la commande de vérification">Copier ↗</button></div><code>Get-FileHash .\Prysm-Server-Setup-1.0.5-x64.exe -Algorithm SHA256</code><p class="micro">SHA-256 attendu</p><code class="hash">a14575f09cdf0ff99e6c2587296779eab941ca2cc36b91f750b6e8f6f8339f41</code></div>
+      
+    </li>
+
+    <li id="etape-3">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">03</span><h2>Installer le serveur.</h2></div>
+        <label>
+          <input type="checkbox" data-step="2" aria-label="Marquer l’étape 3 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Ouvrez l’installateur, choisissez l’emplacement du stockage et suivez ses étapes. Les composants nécessaires sont inclus. Les services PRYSM démarrent automatiquement. N’utilisez pas une installation contenant vos seules copies de données.</p>
+      
+      
+    </li>
+
+    <li id="etape-4">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">04</span><h2>Ouvrir l’assistant.</h2></div>
+        <label>
+          <input type="checkbox" data-step="3" aria-label="Marquer l’étape 4 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Sur le PC du serveur, ouvrez https://127.0.0.1:8443/. Le serveur utilise une identité locale : vérifiez l’adresse et l’identité présentées. Ne désactivez pas globalement les protections de votre navigateur.</p>
+      
+      <a class="text-link" href="https://127.0.0.1:8443/" target="_blank" rel="noopener noreferrer">Ouvrir sur le PC du serveur ↗</a>
+      <p class="micro">Cette adresse ouvre le serveur sur l’appareil que vous utilisez.</p>
+    </li>
+
+    <li id="etape-5">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">05</span><h2>Associer votre téléphone.</h2></div>
+        <label>
+          <input type="checkbox" data-step="4" aria-label="Marquer l’étape 5 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Installez Admin sur Android. Choisissez « Scanner le QR du serveur », autorisez la caméra, puis vérifiez l’adresse et l’identité. Dans « Configuration », créez le compte propriétaire et connectez-vous.</p>
+      
+      
+    </li>
+
+    <li id="etape-6">
+      <div class="step-heading">
+        <div class="step-title"><span class="index" aria-hidden="true">06</span><h2>Vérifier votre première utilisation.</h2></div>
+        <label>
+          <input type="checkbox" data-step="5" aria-label="Marquer l’étape 6 comme faite">
+          <span>Fait</span>
+        </label>
+      </div>
+      <p>Dans « Premiers réglages », vérifiez le serveur, la famille et le stockage. Chaque formulaire s’enregistre séparément. Ajoutez un fichier de test, relisez-le puis redémarrez le serveur pour vérifier que vous le retrouvez. Cela ne qualifie pas encore une restauration complète.</p>
+      
+      
+    </li></ol>
+    </section>
+  </div>
+  <section class="section related-section">
+    <h2>Besoin d’un coup de main ?</h2>
+    <div>
+      <a class="related-link" href="/aide/acces-local/">Le serveur ne répond pas <span aria-hidden="true">↗</span></a>
+      <a class="related-link" href="/aide/sauvegarde-restauration/">Comprendre les sauvegardes <span aria-hidden="true">↗</span></a>
+    </div>
+  </section></main>
+    <footer class="showcase-footer">
+  <div class="showcase-container showcase-footer-inner">
+    <div class="showcase-footer-main">
+      <div class="showcase-footer-brand">
+        <a href="/" aria-label="Prysm, accueil">
+          <img alt="" decoding="async" src="/assets/showcase/prysm-wordmark.svg" width="82" height="28">
+        </a>
+        <p>Ton serveur multimédia, chez toi. Films, musique et photos sur tous tes écrans.</p>
+      </div>
+
+      <nav class="showcase-footer-links" aria-label="Navigation du pied de page">
+        <div>
+          <p class="showcase-footer-label">Produit</p>
+          <ul role="list">
+            <li><a href="/applications/">Les apps</a></li>
+            <li><a href="/serveur/">Prysm Server</a></li>
+            <li><a href="/plus/">Prysm Plus</a></li>
+            <li><a href="/tarifs/">Tarifs</a></li>
+            <li><a href="/comparer/">Comparer</a></li>
+            <li><a href="/telechargements/">Télécharger</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Ressources</p>
+          <ul role="list">
+            <li><a href="/aide/">Centre d’aide</a></li>
+            <li><a href="/nouveautes/">Nouveautés</a></li>
+            <li><a href="/code-source/">Architecture</a></li>
+            <li><a href="/presse/">Presse</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="showcase-footer-label">Compte</p>
+          <ul role="list">
+            <li><a href="/commencer/">Démo d’inscription</a></li>
+            <li><a href="/mon-compte/">Mon compte</a></li>
+            <li><a href="/bientot/">Avant lancement</a></li>
+            <li><a href="/aide/">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="showcase-footer-meta">
+      <div class="showcase-footer-legal">
+        <p>© 2026 Prysm · Fait à Montpellier</p>
+        <a href="/informations-legales/#mentions">Mentions légales</a>
+        <a href="/informations-legales/#confidentialite">Confidentialité</a>
+        <a href="/informations-legales/#cgv">Offres</a>
+      </div>
+      <div class="showcase-footer-controls">
+        <label hidden>
+          Sons de l’interface
+          <button aria-checked="false" class="ps-switch" data-showcase-sound role="switch" type="button"></button>
+        </label>
+        <button aria-pressed="false" class="ps-btn ps-btn--sm" data-motion-toggle hidden type="button">Mettre les animations en pause</button>
+        <a class="link-up" data-showcase-top href="#haut-page">
+          Revenir en haut
+          <svg aria-hidden="true" fill="none" height="14" viewBox="0 0 24 24" width="14"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <button aria-label="Revenir en haut" class="ps-btn ps-btn--icon to-top" data-showcase-top="" data-showcase-top-reveal="" hidden="" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="flex: none;" viewBox="0 0 24 24" width="18"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+</button>
+
+    <div class="showcase-status sr" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>
